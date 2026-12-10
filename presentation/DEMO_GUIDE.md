@@ -11,14 +11,17 @@ Open the slides and have SetWise running on both the Android emulator and Chrome
 
 | Time | What to cover |
 | --- | --- |
-| 0:00–1:35 | Introduce who SetWise is for and what was in the Week 10 build. |
-| 1:35–4:20 | Show Sign in, Guest, and Forgot password. Sign in to the demo account. Open Push Day, show bench press photos, and log **185 lb × 3**, **205 lb × 1**, and **135 lb × 8**. Use the rest timer and finish the workout. |
-| 4:20–6:35 | Reopen Push Day and expand **Progressive overload**. With Muscle selected, show the **135 lb × 9** target. Use the prefill, then cancel. Explain what would trigger a weight increase. |
-| 6:35–8:40 | In History, choose **Push Day** and today's calendar date. Show the matching entry. In Progress, choose **Bench Press**, use a chart point or arrows, and switch the exact-rep record from 3 to 1. |
-| 8:40–10:35 | Show the current streak and stats in Profile. Explain the visibility switch. Return to Routines on Android, then show the same screen in Chrome and point out how the layout adapts. |
-| 10:35–12:15 | Explain the Flutter UI, Dart rules, and device storage. |
-| 12:15–13:30 | Cover actual test results, packaging, and platform limits. |
-| 13:30–14:25 | Explain one problem you solved and one thing you'd improve. |
+| 0:00–1:20 | Introduce who SetWise is for and what was in the Week 10 build. |
+| 1:20–4:00 | Show Sign in, Guest, and Forgot password. Sign in to the demo account. Open Push Day, show bench press photos, and log **185 lb × 3**, **205 lb × 1**, and **135 lb × 8**. Use the rest timer and finish the workout. |
+| 4:00–6:10 | Reopen Push Day and expand **Progressive overload**. With Muscle selected, show the **135 lb × 9** target. Use the prefill, then cancel. Explain what would trigger a weight increase. |
+| 6:10–8:00 | In History, choose **Push Day** and today's calendar date. Show the matching entry. In Progress, choose **Bench Press**, use a chart point or arrows, and switch the exact-rep record from 3 to 1. |
+| 8:00–9:45 | Show the current streak and stats in Profile. Explain the visibility switch. Return to Routines on Android, then show the same screen in Chrome and point out how the layout adapts. |
+| 9:45–10:40 | Give the tech stack. Name Flutter, Dart, local storage, exercise media packages, and the optional profile service. |
+| 10:40–11:25 | Follow one set from the Flutter form to local storage and the coach. |
+| 11:25–12:10 | Explain what stays on the device and what appears in a shared profile. |
+| 12:10–12:55 | Cover actual test results, packaging, and platform limits. |
+| 12:55–13:35 | Show the coach test. Explain what it expects after one and two sessions at the top of the rep range. |
+| 13:35–14:25 | Explain one problem you solved and one thing you'd improve. |
 | 14:25–15:00 | Give the individual contribution and open the repository link if time allows. |
 | 15:00–20:00 | Q&A. |
 
