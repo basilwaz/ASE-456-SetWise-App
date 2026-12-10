@@ -67,3 +67,5 @@ The analyzer and eight Flutter tests passed. The final workout flow was exercise
 - `lib/models.dart`, `lib/store.dart`, and `lib/coaching.dart` contain records, device storage, and rep and streak rules.
 - `lib/accounts.dart`, `lib/sign_in.dart`, `lib/profile.dart`, and `lib/profile_service.dart` handle signed-in and guest profiles, recovery, visibility, and optional publishing.
 - Built-in exercise photos and cues are from [Free Exercise DB](https://github.com/yuhonas/free-exercise-db). The source license is in [assets/exercises/LICENSE.txt](assets/exercises/LICENSE.txt).
+
+d
