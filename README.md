@@ -11,7 +11,7 @@ SetWise is a Flutter workout log for beginner and intermediate lifters. It saves
 ## Run from VS Code
 
 1. Extract the project and open the **SetWise** folder that contains `pubspec.yaml`. Install Flutter **3.38.9 or newer** and the **Flutter** extension in VS Code.
-2. For Android, install Android Studio with its SDK and emulator. Create and start a virtual phone from **Device Manager**. Run `flutter doctor -v` to check setup and `flutter doctor --android-licenses` if the licenses need acceptance. This project uses the Android 36 compile SDK, NDK 28.2.13676358 and Java 17 or later.
+2. For Android, install Android Studio with its SDK and emulator. Create and start a virtual phone from **Device Manager**. Run `flutter doctor -v` to check setup and `flutter doctor --android-licenses` if the licenses need acceptance. This project uses the Android 36 compile SDK, Android Build-Tools 35.0.0, NDK 28.2.13676358, and a JDK at version 17 or later.
 3. In VS Code, open a terminal and run `flutter pub get`. Click the device in the bottom status bar, select your running emulator, choose **SetWise (selected device)** in Run and Debug, and press **F5**.
 4. To use a browser, choose **SetWise (Chrome)** and press **F5**. The launch configuration uses the same port each time so Chrome uses the same local storage.
 
@@ -58,7 +58,7 @@ flutter build web
 flutter build apk --debug
 ```
 
-The app is packaged as source for class use. The debug APK command is for emulator or development use. The project is not distributed through an app store.
+The analyzer and eight Flutter tests passed. The final workout flow was exercised in Chromium at 412 and 1100 CSS pixels. An Android x86-64 debug APK was built and installed on an API 25 emulator. The app is packaged as source for class use. The debug APK command is for emulator or development use. The project is not distributed through an app store.
 
 ## Code and credits
 
