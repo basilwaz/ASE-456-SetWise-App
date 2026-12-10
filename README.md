@@ -59,7 +59,7 @@ flutter build web
 flutter build apk --debug
 ```
 
-The analyzer and eight Flutter tests passed. The final workout flow was exercised in Chromium at 412 and 1100 CSS pixels. An Android x86-64 debug APK was built and installed on an API 25 emulator. The app is packaged as source for class use. The debug APK command is for emulator or development use. The project is not distributed through an app store.
+The analyzer and eight Flutter tests passed. The final workout flow was exercised in Chromium at 412 and 1100 CSS pixels. An Android x86-64 debug APK was built and installed on an API 25 emulator. That check covered guest mode, opening an active workout, and viewing the exercise guide. The app is packaged as source for class use. The debug APK command is for emulator or development use. The project is not distributed through an app store.
 
 ## Code and credits
 
