@@ -4,6 +4,7 @@
 
 SetWise is a Flutter workout log for beginner and intermediate lifters. It saves routines and sets, tracks records at each exact rep count, and suggests a rep target for the next session.
 
+- [VS Code ZIP](https://raw.githubusercontent.com/basilwaz/ASE-456-SetWise-App/downloads/SetWise-VSCode.zip)
 - [Final presentation](presentation/SetWise-Final-Presentation.pptx)
 - [15-minute demo and rehearsal guide](presentation/DEMO_GUIDE.md)
 - [GitHub repository](https://github.com/basilwaz/ASE-456-SetWise-App)
