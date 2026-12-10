@@ -5,24 +5,24 @@
 
 ## Set up before class
 
-Open the slides, the app on the Android emulator if available, and the app in Chrome as a backup. Prepare each device separately because the data is saved per installation. Make a throwaway local account with a display name for class. Keep its recovery code somewhere you can refer to. In Settings, choose pounds, set the timer to 5 seconds, and load the labeled sample workouts. Stay signed out of your demo account until you're ready to show the sign-in screen.
+Open the slides and have SetWise running on both the Android emulator and Chrome. Put the Chrome window on Routines so you can switch to it during the cross-platform demo. Prepare each device separately because the data is saved per installation. Make a throwaway local account with a display name for class. Keep its recovery code somewhere you can refer to. In Settings, choose pounds, set the timer to 5 seconds, and load the labeled sample workouts. Stay signed out of your demo account until you're ready to show the sign-in screen.
 
 ## Demo order
 
 | Time | What to cover |
 | --- | --- |
-| 0:00–1:30 | Introduce who SetWise is for and what was in the Week 10 build. |
-| 1:30–4:00 | Show Sign in, Guest, and Forgot password. Sign in to the demo account. Open Push Day, show bench press photos, and log **185 lb × 3**, **205 lb × 1**, and **135 lb × 8**. Use the rest timer and finish the workout. |
-| 4:00–6:45 | Reopen Push Day and expand **Progressive overload**. With Muscle selected, show the **135 lb × 9** target. Use the prefill, then cancel. Explain what would trigger a weight increase. |
-| 6:45–8:50 | In History, choose **Push Day** and today's calendar date. Show the matching entry. In Progress, choose **Bench Press**, use a chart point or arrows, and switch the exact-rep record from 3 to 1. |
-| 8:50–10:30 | Show the current streak and stats in Profile. Explain the visibility switch. Show the routine screen on the second device or resize Chrome. |
-| 10:30–12:00 | Explain the Flutter UI, Dart rules, and device storage. |
-| 12:00–13:15 | Cover actual test results, packaging, and platform limits. |
-| 13:15–14:15 | Explain one problem you solved and one thing you'd improve. |
-| 14:15–15:00 | Give the individual contribution and open the repository link if time allows. |
+| 0:00–1:35 | Introduce who SetWise is for and what was in the Week 10 build. |
+| 1:35–4:20 | Show Sign in, Guest, and Forgot password. Sign in to the demo account. Open Push Day, show bench press photos, and log **185 lb × 3**, **205 lb × 1**, and **135 lb × 8**. Use the rest timer and finish the workout. |
+| 4:20–6:35 | Reopen Push Day and expand **Progressive overload**. With Muscle selected, show the **135 lb × 9** target. Use the prefill, then cancel. Explain what would trigger a weight increase. |
+| 6:35–8:40 | In History, choose **Push Day** and today's calendar date. Show the matching entry. In Progress, choose **Bench Press**, use a chart point or arrows, and switch the exact-rep record from 3 to 1. |
+| 8:40–10:35 | Show the current streak and stats in Profile. Explain the visibility switch. Return to Routines on Android, then show the same screen in Chrome and point out how the layout adapts. |
+| 10:35–12:15 | Explain the Flutter UI, Dart rules, and device storage. |
+| 12:15–13:30 | Cover actual test results, packaging, and platform limits. |
+| 13:30–14:25 | Explain one problem you solved and one thing you'd improve. |
+| 14:25–15:00 | Give the individual contribution and open the repository link if time allows. |
 | 15:00–20:00 | Q&A. |
 
-If the live demo misbehaves, switch to the same flow in Chrome or use the final build screens in the deck. For a clean replay, discard any unfinished draft before starting and use a fresh demo account if the last workout already contains the same exercise.
+If the emulator stops responding, continue live in Chrome and show the app at phone and desktop widths. The slides have screenshots you can use to recap an interrupted step. For a clean replay, discard any unfinished draft before starting and use a fresh demo account if the last workout already contains the same exercise.
 
 ## Questions to practice
 
